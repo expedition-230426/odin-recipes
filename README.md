@@ -1,0 +1,2 @@
+This is my first project. I have to create a website called recipes. It is a website consisting of different recipes. I have to link the recipes to the main index.html files
+I will be able to make an ordered and unordered list, create links and images, paragraphs and more. The most important thing is i can consolidate what i have learnt in the last few lessons
